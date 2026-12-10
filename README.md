@@ -147,6 +147,8 @@ Two original browser games, one about finding lift and one about finding a line 
 
 I work on measuring model and agent behavior, from claim-level checks to tasks scored by their effects. The AI Research Lab explores how to make training and inference experiments reproducible.
 
+**Infinite Decisions** is an experiment in evolving charging policies for synthetic electric fleets. I compare runs guided by the OpenAI Decisions API with an offline control, measuring missed departures, electricity cost, and modeled carbon on held-out scenarios.
+
 <details>
 <summary>Evaluation tools, benchmarks, and experiments</summary>
 
