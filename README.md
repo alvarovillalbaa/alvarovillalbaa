@@ -41,7 +41,7 @@ Tools for giving agents context, composing reusable workflows, and connecting th
 | [Search Gateway](https://github.com/alvarovillalbaa/search-gateway) | Self-hosted multi-provider search and source retrieval for apps and agents. [SDK releases](https://github.com/alvarovillalbaa/search-gateway/releases) |
 | [OCR Gateway](https://github.com/alvarovillalbaa/ocr-gateway) | Self-hosted document parsing across OCR, vision, and local providers, with citations and embedding-ready chunks. [SDK releases](https://github.com/alvarovillalbaa/ocr-gateway/releases) |
 | [AI App Jumpstart](https://github.com/alvarovillalbaa/ai-app-jumpstart) | A Next.js and Eve starter that shares application records across a web UI, REST, CLI, and MCP. In development. |
-| [vAFS](https://github.com/alvarovillalbaa/vafs) | A local AFS reader and read-only MCP entry point, alongside an earlier virtual filesystem prototype. |
+| [vAFS](https://github.com/alvarovillalbaa/vafs) | A local AFS reader and read-only MCP entry point, with a hosted virtual filesystem in development. |
 | [Agent Library](https://github.com/alvarovillalbaa/agent-library) | A catalogue of agent skills, MCP servers, subagents, and commands for business work. Archived. |
 | [Business Claw](https://github.com/alvarovillalbaa/business-claw) | A control-plane prototype for separate OpenClaw workspaces per customer organization. Archived. |
 
@@ -70,7 +70,7 @@ Tools that fit into a code editor, browser, test suite, or publishing workflow.
 | [Contextlet](https://github.com/alvarovillalbaa/contextlet) | A VS Code extension that turns selected code and diagnostics into a Markdown handoff you can review. [Developer preview](https://github.com/alvarovillalbaa/contextlet/releases) |
 | [Tracelet](https://github.com/alvarovillalbaa/tracelet) | A Chrome extension for recording a tab, editing the resulting checklist, and replaying approved steps. [Get the extension](https://tracelet-three.vercel.app) |
 | [Intakelet](https://github.com/alvarovillalbaa/intakelet) | An onboarding SDK that turns customer files and public websites into reviewed records and source-backed knowledge. [Playground](https://intakelet.vercel.app) |
-| [Clero](https://github.com/alvarovillalbaa/clero) | A Markdown documentation publisher with a local editing workspace, reader, and static-site CLI. |
+| [Clero](https://github.com/alvarovillalbaa/clero) | A Markdown documentation publisher with a local editing workspace, reader, and static-site CLI. Archived. |
 
 </details>
 
@@ -88,7 +88,7 @@ I build small native tools for jobs I do often, from finding documents to record
 | [Roomlet](https://github.com/alvarovillalbaa/roomlet) | A native macOS utility for reviewing large files and reclaiming disk space. [Developer preview](https://github.com/alvarovillalbaa/roomlet/releases/tag/v0.1.1-preview.1) |
 | [Conductor](https://github.com/alvarovillalbaa/conductor) | A native iOS prototype that works backward from a shared finish time to schedule when tasks should start. |
 | [Spatial Whiteboard](https://github.com/alvarovillalbaa/spatial-whiteboard) | A native visionOS prototype for drawing and editing diagrams in a spatial window. |
-| [Watch Agents](https://github.com/alvarovillalbaa/smart-watch-agents) | A self-hosted control hub for Hermes and OpenClaw runs, with macOS, watchOS, and Wear OS companion source. [Web preview](https://watch-agents-alvaro.vercel.app) |
+| [Smart Agents](https://github.com/alvarovillalbaa/smart-agents) | A self-hosted hub for tracking agent runs and receiving completion alerts across devices. [Web preview](https://watch-agents-alvaro.vercel.app) |
 
 </details>
 
@@ -105,7 +105,7 @@ Workspaces for things I do away from the terminal, including planning trips, lea
 | [Sift](https://github.com/alvarovillalbaa/sift-analytics) | Explore local files with DuckDB, inspect generated SQL, and arrange dashboard views. [Web app](https://sift-analytics.vercel.app/) |
 | [Still](https://github.com/alvarovillalbaa/still-markdown) | Write in rich-text or Markdown source mode, with device-local editing. [Web app](https://still-markdown.vercel.app/) |
 | [Parola](https://github.com/alvarovillalbaa/parola) | Practice vocabulary and grammar with active recall, spaced review, and offline progress. [Web app](https://parola-eta.vercel.app/) |
-| [Minuta](https://github.com/alvarovillalbaa/minuta) | A Spanish-first meeting notebook with on-device transcription and source-quoted notes you can review. [Web app](https://minuta-liard.vercel.app) |
+| [Minuta](https://github.com/alvarovillalbaa/minuta) | A Spanish-first meeting notebook with on-device transcription and source-quoted notes you can review. [Web app](https://minuta-liard.vercel.app) Archived. |
 | [Ayudario](https://github.com/alvarovillalbaa/ayudario) | Find Spanish public aid through official sources and build a private preparation checklist. [Web app](https://ayudario-xi.vercel.app) |
 | [Kickoff](https://github.com/alvarovillalbaa/kickoff) | A Spanish-language app for finding football games, organizing players, and booking pitches. [Preview](https://kickoff-football-seven.vercel.app/) |
 | [Dearweek](https://github.com/alvarovillalbaa/dearweek) | A family memory app with per-story audiences for iOS, Android, and web. Archived. |
@@ -117,12 +117,12 @@ Workspaces for things I do away from the terminal, including planning trips, lea
 
 | Project | What it does |
 | --- | --- |
-| [Pliego](https://github.com/alvarovillalbaa/pliego) | Design generative posters, preview them at room scale, and explore lamp forms. [Web app](https://pliego-zeta.vercel.app) |
+| [Pliego](https://github.com/alvarovillalbaa/pliego) | Design generative prints and preview framed pieces at room scale. [Web app](https://pliego-zeta.vercel.app) |
 | [Inspiration Canvas](https://github.com/alvarovillalbaa/inspiration-canvas) | Collect, arrange, and annotate visual references on a local-first infinite canvas. [Web app](https://inspiration-canvas.vercel.app) |
 | [Linen](https://github.com/alvarovillalbaa/linen) | Build a portable personal site from links, projects, notes, and media. Source available, with hosting pending. |
 | [Intelligent Visualization](https://github.com/alvarovillalbaa/intelligent-visualization) | A workbench for interactive slides, courses, and reports designed to publish as standalone HTML. In development. |
-| [Forway](https://github.com/alvarovillalbaa/forway) | Audit website content, edit drafts, and compare reviewed sets of AI answers. [Web app](https://forway.vercel.app) |
-| [Linky](https://github.com/alvarovillalbaa/linky) | Manage destinations, scope recipient access, and report link redemptions. [Preview](https://linky-alvaro.vercel.app) |
+| [Forway](https://github.com/alvarovillalbaa/forway) | Audit website content, edit drafts, and compare reviewed sets of AI answers. [Web app](https://forway.vercel.app) Archived. |
+| [Linky](https://github.com/alvarovillalbaa/linky) | Manage destinations, scope recipient access, and report link redemptions. [Preview](https://linky-alvaro.vercel.app) Archived. |
 | [Before the Launch](https://github.com/alvarovillalbaa/before-the-launch) | Review launch messaging, pricing, and product decisions with configurable persona agents. |
 | [The Known World](https://github.com/alvarovillalbaa/known-world) | An unofficial, interactive WebGL atlas of Westeros and Essos. Archived. |
 
@@ -138,7 +138,7 @@ Two original browser games, one about finding lift and one about finding a line 
 | Project | What it is |
 | --- | --- |
 | [Driftwing](https://github.com/alvarovillalbaa/driftwing) | A wind-driven flight game with procedural courses, replayable seeds, and free flight. [Play](https://driftwing-alvaro.vercel.app) |
-| [Fallline](https://github.com/alvarovillalbaa/fallline) | A downhill snowboard game with carving, jumps, gates, and replayable terrain. [Play](https://fallline-alvaro.vercel.app) |
+| [Fallline](https://github.com/alvarovillalbaa/fallline) | A downhill snowboard game with carving, jumps, gates, and replayable terrain. [Play](https://fallline-alvaro.vercel.app) Archived. |
 | [La Porra](https://github.com/alvarovillalbaa/la-porra) | A points-only football prediction game for groups of friends. Archived prototype. |
 
 </details>
@@ -156,22 +156,22 @@ I work on measuring model and agent behavior, from claim-level checks to tasks s
 | --- | --- |
 | [Open Evals](https://github.com/alvarovillalbaa/open-evals) | Provider-independent evaluations, prompt improvement, and release gates. [Local quick start](https://github.com/alvarovillalbaa/open-evals/blob/main/README.md#quick-start) |
 | [HRBench Ops](https://github.com/alvarovillalbaa/hr-bench) | Synthetic HR workflow tasks scored by replaying agent actions and checking final sandbox state. [Task explorer](https://hr-bench.vercel.app) |
-| [Personal Evals](https://github.com/alvarovillalbaa/my-evals) | A local CLI for building portable Harbor tasks from your own work and comparing model or provider runs. |
-| [Quantopsy](https://github.com/alvarovillalbaa/quantopsy) | GGUF quantization diagnostics and selective weight restoration. The first inference experiment missed its recovery criteria. |
+| [Personal Evals](https://github.com/alvarovillalbaa/my-evals) | A local CLI for building portable Harbor tasks from your own work and comparing model or provider runs. Archived. |
 | [CPO](https://github.com/alvarovillalbaa/cpo) | Continuous prompt optimization under a fixed evaluation budget, with separate holdout qualification. |
 
 </details>
 
 #### AI Research Lab
 
-Independent repositories for model research, training, inference, and experiment infrastructure. [Lab](https://github.com/alvarovillalbaa/lab) brings the components together; each component can also be used independently.
+Independent repositories for model research, training, inference, and experiment infrastructure. [AI Lab](https://github.com/alvarovillalbaa/ai-lab) brings the components together; each component can also be used independently.
 
 <details>
 <summary>AI Research Lab repositories</summary>
 
 | Project | What it covers |
 | --- | --- |
-| [LLM Lab](https://github.com/alvarovillalbaa/lab) | A blueprint and execution scaffold for reproducible model training, evaluation, serving, and cost reporting. |
+| [AI Lab](https://github.com/alvarovillalbaa/ai-lab) | A blueprint and execution scaffold for reproducible model training, evaluation, serving, and cost reporting. |
+| [Quantopsy](https://github.com/alvarovillalbaa/quantopsy) | GGUF quantization diagnostics and selective weight restoration. The first inference experiment missed its recovery criteria. |
 | [compute-economics](https://github.com/alvarovillalbaa/compute-economics) | Python package for estimating LLM training compute, GPU hours, and cost from explicit assumptions. |
 | [compute-planner](https://github.com/alvarovillalbaa/compute-planner) | Python package and CLI for estimating training compute and ranking jobs and candidate providers. |
 | [experiment-kit](https://github.com/alvarovillalbaa/experiment-kit) | Python package and CLI for validating reproducible experiment records. |
@@ -220,8 +220,8 @@ Madrid community sites, hackathon projects, and the code I wrote while learning 
 
 | Project | What it is |
 | --- | --- |
-| [Happy Run](https://github.com/alvarovillalbaa/happy-run) | Website and identity for a social running club in Madrid. [Visit the site](https://happy-run-six.vercel.app/) |
-| [teki](https://github.com/alvarovillalbaa/teki) | A website and discussion space for a Madrid technology community. [Visit the site](https://teki-chi.vercel.app/) |
+| [Happy Run](https://github.com/alvarovillalbaa/happy-run) | Website and identity for a social running club in Madrid. [Visit the site](https://happy-run-six.vercel.app/) Archived. |
+| [teki](https://github.com/alvarovillalbaa/teki) | A website and discussion space for a Madrid technology community. [Visit the site](https://teki-chi.vercel.app/) Archived. |
 | [X Ray / HackSpain 2026](https://github.com/alvarovillalbaa/hackspain-2026) | Team-built SME cash-flow and refinancing demo. I worked on the Next.js/Eve app and marketplace integration. |
 | [Cursor hackathon](https://github.com/alvarovillalbaa/cursor-hackathon-3) | A Next.js starter with Python and MediaPipe experiments for extracting body landmarks and joint angles from images. |
 | [earlycode](https://github.com/alvarovillalbaa/earlycode) | A learning archive of my early games, bots, data experiments, and web projects. |
