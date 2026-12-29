@@ -163,7 +163,7 @@ I work on measuring model and agent behavior, from claim-level checks to tasks s
 
 #### AI Research Lab
 
-Independent repositories for model research, training, inference, and experiment infrastructure. [AI Lab](https://github.com/alvarovillalbaa/ai-lab) brings the components together; each component can also be used independently.
+[AI Lab](https://github.com/alvarovillalbaa/ai-lab) combines research tools and tracks what each one can run today. The [2027 plan](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/roadmap/2027/README.md) covers a 300M dense reference, larger model designs and two discovery studies.
 
 <details>
 <summary>AI Research Lab repositories</summary>
@@ -172,21 +172,15 @@ Independent repositories for model research, training, inference, and experiment
 | --- | --- |
 | [AI Lab](https://github.com/alvarovillalbaa/ai-lab) | A blueprint and execution scaffold for reproducible model training, evaluation, serving, and cost reporting. |
 | [Quantopsy](https://github.com/alvarovillalbaa/quantopsy) | GGUF quantization diagnostics and selective weight restoration. The first inference experiment missed its recovery criteria. |
-| [compute-economics](https://github.com/alvarovillalbaa/compute-economics) | Python package for estimating LLM training compute, GPU hours, and cost from explicit assumptions. |
-| [compute-planner](https://github.com/alvarovillalbaa/compute-planner) | Python package and CLI for estimating training compute and ranking jobs and candidate providers. |
-| [experiment-kit](https://github.com/alvarovillalbaa/experiment-kit) | Python package and CLI for validating reproducible experiment records. |
+| [experiment-kit](https://github.com/alvarovillalbaa/experiment-kit) | A Python package for validating experiment records and a separate [artifact resolution specification](https://github.com/alvarovillalbaa/experiment-kit/tree/main/packages/research-artifacts). |
 | [model-distillation](https://github.com/alvarovillalbaa/model-distillation) | Python package and CLI for building verifier-gated preference data from teacher responses. |
 | [verification-runtime](https://github.com/alvarovillalbaa/verification-runtime) | Python package and CLI for exact-match verification and structured verdicts. |
-| [compute-runners](https://github.com/alvarovillalbaa/compute-runners) | Specification for running jobs on local, cluster, or provider backends and collecting execution receipts. |
-| [inference-benchmarks](https://github.com/alvarovillalbaa/inference-benchmarks) | Specification for measuring compatible inference endpoints and runtime adapters. |
+| [compute-runners](https://github.com/alvarovillalbaa/compute-runners) | [Economics](https://github.com/alvarovillalbaa/compute-runners/tree/main/packages/compute-economics) estimates training costs. [Planning](https://github.com/alvarovillalbaa/compute-runners/tree/main/packages/compute-planner) ranks jobs and suggests providers. Execution and receipts are planned. |
 | [ml-foundations](https://github.com/alvarovillalbaa/ml-foundations) | Plan for from-scratch ML implementations checked against numeric reference results. |
-| [model-architectures](https://github.com/alvarovillalbaa/model-architectures) | Specification for model definitions, forward and generation interfaces, and weight compatibility. |
-| [model-data](https://github.com/alvarovillalbaa/model-data) | Specification for versioned model datasets, including deduplication, packing, sharding, and provenance. |
+| [model-data](https://github.com/alvarovillalbaa/model-data) | Specifications for versioned datasets, split isolation, packing and [tokenizers](https://github.com/alvarovillalbaa/model-data/tree/main/packages/model-tokenizers). |
 | [model-posttraining](https://github.com/alvarovillalbaa/model-posttraining) | Specification for adapting checkpoints through supervised, preference, and reward-based training. |
-| [model-pretraining](https://github.com/alvarovillalbaa/model-pretraining) | Specification for language-model training, checkpoint resume, and export. |
-| [model-serving](https://github.com/alvarovillalbaa/model-serving) | Specification for serving model artifacts and measuring latency and throughput. |
-| [model-tokenizers](https://github.com/alvarovillalbaa/model-tokenizers) | Specification for training, inspecting, and comparing versioned tokenizer artifacts. |
-| [research-artifacts](https://github.com/alvarovillalbaa/research-artifacts) | Specification for resolving, transferring, caching, and verifying research artifacts. |
+| [model-pretraining](https://github.com/alvarovillalbaa/model-pretraining) | [Model designs](https://github.com/alvarovillalbaa/model-pretraining/tree/main/packages/model-architectures) and specifications for training, checkpoint recovery and export. |
+| [model-serving](https://github.com/alvarovillalbaa/model-serving) | Specifications for model loading and endpoint lifecycle, plus [independent inference benchmarks](https://github.com/alvarovillalbaa/model-serving/tree/main/packages/inference-benchmarks). |
 | [research-controller](https://github.com/alvarovillalbaa/research-controller) | Specification for coordinating bounded model experiments through generation, training, and evaluation adapters. |
 | [rl-environments](https://github.com/alvarovillalbaa/rl-environments) | Specification for reusable reinforcement-learning environments and task protocols. |
 
