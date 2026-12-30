@@ -163,26 +163,26 @@ I work on measuring model and agent behavior, from claim-level checks to tasks s
 
 #### AI Research Lab
 
-[AI Lab](https://github.com/alvarovillalbaa/ai-lab) combines research tools and tracks what each one can run today. The [2027 plan](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/roadmap/2027/README.md) covers a 300M dense reference, larger model designs and two discovery studies.
+[AI Lab](https://github.com/alvarovillalbaa/ai-lab) combines research tools and uses [Open Evals](https://github.com/alvarovillalbaa/open-evals) for evaluation. The [2027 plan](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/roadmap/2027/README.md) covers a 300M dense reference, larger model designs and two discovery studies.
 
 <details>
 <summary>AI Research Lab repositories</summary>
 
 | Project | What it covers |
 | --- | --- |
-| [AI Lab](https://github.com/alvarovillalbaa/ai-lab) | A blueprint and execution scaffold for reproducible model training, evaluation, serving, and cost reporting. |
+| [AI Lab](https://github.com/alvarovillalbaa/ai-lab) | CPU reference exercises, experiment recipes and reproducibility checks. |
 | [Quantopsy](https://github.com/alvarovillalbaa/quantopsy) | GGUF quantization diagnostics and selective weight restoration. The first inference experiment missed its recovery criteria. |
-| [experiment-kit](https://github.com/alvarovillalbaa/experiment-kit) | A Python package for validating experiment records and a separate [artifact resolution specification](https://github.com/alvarovillalbaa/experiment-kit/tree/main/packages/research-artifacts). |
+| [experiment-kit](https://github.com/alvarovillalbaa/experiment-kit) | A Python package for validating experiment records and a separate [local artifact resolver](https://github.com/alvarovillalbaa/experiment-kit/tree/main/packages/research-artifacts). |
 | [model-distillation](https://github.com/alvarovillalbaa/model-distillation) | Python package and CLI for building verifier-gated preference data from teacher responses. |
 | [verification-runtime](https://github.com/alvarovillalbaa/verification-runtime) | Python package and CLI for exact-match verification and structured verdicts. |
-| [compute-runners](https://github.com/alvarovillalbaa/compute-runners) | [Economics](https://github.com/alvarovillalbaa/compute-runners/tree/main/packages/compute-economics) estimates training costs. [Planning](https://github.com/alvarovillalbaa/compute-runners/tree/main/packages/compute-planner) ranks jobs and suggests providers. Execution and receipts are planned. |
-| [ml-foundations](https://github.com/alvarovillalbaa/ml-foundations) | Plan for from-scratch ML implementations checked against numeric reference results. |
-| [model-data](https://github.com/alvarovillalbaa/model-data) | Specifications for versioned datasets, split isolation, packing and [tokenizers](https://github.com/alvarovillalbaa/model-data/tree/main/packages/model-tokenizers). |
-| [model-posttraining](https://github.com/alvarovillalbaa/model-posttraining) | Specification for adapting checkpoints through supervised, preference, and reward-based training. |
-| [model-pretraining](https://github.com/alvarovillalbaa/model-pretraining) | [Model designs](https://github.com/alvarovillalbaa/model-pretraining/tree/main/packages/model-architectures) and specifications for training, checkpoint recovery and export. |
-| [model-serving](https://github.com/alvarovillalbaa/model-serving) | Specifications for model loading and endpoint lifecycle, plus [independent inference benchmarks](https://github.com/alvarovillalbaa/model-serving/tree/main/packages/inference-benchmarks). |
-| [research-controller](https://github.com/alvarovillalbaa/research-controller) | Specification for coordinating bounded model experiments through generation, training, and evaluation adapters. |
-| [rl-environments](https://github.com/alvarovillalbaa/rl-environments) | Specification for reusable reinforcement-learning environments and task protocols. |
+| [compute-runners](https://github.com/alvarovillalbaa/compute-runners) | [Economics](https://github.com/alvarovillalbaa/compute-runners/tree/main/packages/compute-economics) estimates training costs. [Planning](https://github.com/alvarovillalbaa/compute-runners/tree/main/packages/compute-planner) ranks jobs and suggests providers. A local runner records commands, outcomes and artifacts. |
+| [ml-foundations](https://github.com/alvarovillalbaa/ml-foundations) | Least-squares and policy-gradient examples with numerical checks. |
+| [model-data](https://github.com/alvarovillalbaa/model-data) | Versioned datasets, split isolation, packing and [tokenizers](https://github.com/alvarovillalbaa/model-data/tree/main/packages/model-tokenizers). |
+| [model-posttraining](https://github.com/alvarovillalbaa/model-posttraining) | Local CPU examples of supervised, preference and reward-weighted training. |
+| [model-pretraining](https://github.com/alvarovillalbaa/model-pretraining) | [Model designs](https://github.com/alvarovillalbaa/model-pretraining/tree/main/packages/model-architectures) and CPU reference code for training, checkpoint recovery and export. |
+| [model-serving](https://github.com/alvarovillalbaa/model-serving) | Local workers and loopback HTTP serving, plus [independent inference benchmarks](https://github.com/alvarovillalbaa/model-serving/tree/main/packages/inference-benchmarks). |
+| [research-controller](https://github.com/alvarovillalbaa/research-controller) | Bounded local experiment execution, restart checks and adapter proposals. |
+| [rl-environments](https://github.com/alvarovillalbaa/rl-environments) | Deterministic environments with snapshot and replay tests. |
 
 </details>
 
