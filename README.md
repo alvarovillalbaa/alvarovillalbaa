@@ -8,6 +8,28 @@ I came to software through aerospace engineering. Here you'll find agent infrast
 
 [Website](https://alvarovillalba.com/) · [LinkedIn](https://www.linkedin.com/in/alvarovillalbaperez/) · [Public projects](#projects)
 
+## Interactive project guide
+
+**Five projects. What do you want to try?** Start with a writing task, a model decision or an agent workflow.
+
+[Interactive example](docs/launch/index.html) · [Watch 30 seconds](docs/launch/demo.mp4) · [Five workflows](docs/launch/use-cases.md) · [Contribute](CONTRIBUTING.md) · [Guide license](docs/launch/LICENSE)
+
+[![Álvaro Villalba offline example showing write without distractions](docs/launch/preview.png)](docs/launch/demo.mp4)
+
+### Try the example
+
+Download [index.html](docs/launch/index.html) with **Download raw file** and open it locally. Select **Write without distractions**, then set **Guide** to **Try it**. Read the exported Markdown outside the editor. Save the example as JSON to inspect the inputs and result. The film shows this standalone example. No login, installation or API key is required.
+
+This offline guide links to public source repositories. Each project maintains its own license and installation requirements.
+
+### Get started
+
+To keep a local copy of this guide after merge, clone the profile and open `docs/launch/index.html`. For this pull request, use the direct file download above.
+
+```sh
+git clone --depth 1 https://github.com/alvarovillalbaa/alvarovillalbaa.git
+```
+
 ## Start here
 
 - **Build the interface for an agent.** [agentcn/ui](https://github.com/alvarovillalbaa/agentcn-ui) provides React components for runs, approvals, tool calls, and artifacts. [Explore the demos](https://agentcn-ui.vercel.app/).
